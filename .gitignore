@@ -1,0 +1,12 @@
+# Compiled class files
+bin/
+
+# IDE
+.vscode/
+
+# Root duplicate of source
+/MyAgent.java
+
+# OS files
+Thumbs.db
+.DS_Store
